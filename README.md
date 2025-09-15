@@ -1,3 +1,18 @@
+Portfolio - Zainab Haidari
+A modern and responsive portfolio built with React.
+🚀 Live Demo
+URL: https://final-portfolio-6u7mhs7m5-zainab-haidaris-projects.vercel.app/
+📁 GitHub Repository
+🛠️ Technologies Used
+React.js
+CSS3 + CSS Variables
+React Router
+Responsive Design
+Dark/Light Mode
+📞 Contact
+Email: zainabhaidari246@gmail.com
+GitHub: zainab-artist
+Instagram: zainab_8210
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
